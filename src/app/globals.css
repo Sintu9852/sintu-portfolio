@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #F3EFE6;
+  --bg-card: #FAF8F3;
+  --accent-burgundy: #8B121C;
+  --accent-burgundy-dark: #6E0D16;
+  --ink: #1A1918;
+  --muted: #6E6A63;
+  --border-hairline: #DCD6CA;
+  --font-display: "Bebas Neue";
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@theme inline {
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+html,
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: 0.015em;
+}
+
+.font-mono-label {
+  font-family: var(--font-mono), monospace;
+  letter-spacing: 0.08em;
+}
+
+.font-hand {
+  font-family: "Caveat", cursive;
+}
+
+.font-brand-serif {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+}
+
+/* Subtle natural printed-paper texture */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* Masking tape visual */
+.masking-tape {
+  background: linear-gradient(
+    180deg,
+    rgba(232, 223, 203, 0.9) 0%,
+    rgba(218, 206, 181, 0.84) 100%
+  );
+  box-shadow: 0 1px 3px rgba(26, 25, 24, 0.14);
+}
