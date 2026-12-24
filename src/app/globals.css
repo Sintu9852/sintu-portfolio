@@ -26,6 +26,10 @@ body {
   overflow-x: hidden;
 }
 
+section[id] {
+  scroll-margin-top: 76px;
+}
+
 .font-display {
   font-family: var(--font-display), Impact, sans-serif;
   letter-spacing: 0.015em;

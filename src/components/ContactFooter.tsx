@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { ArrowRight, ArrowUp, Download, Mail, Phone, Send } from "lucide-react";
+import { ArrowRight, ArrowUp, Download, Mail, Send } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { BrushPaintedText } from "./BrushText";
 import { BrandLogo } from "./BrandLogo";
@@ -73,13 +73,6 @@ export function ContactFooter() {
       value: PORTFOLIO_DATA.email,
       href: `mailto:${PORTFOLIO_DATA.email}`,
       icon: Mail,
-      external: false,
-    },
-    {
-      label: "PHONE",
-      value: PORTFOLIO_DATA.phone,
-      href: `tel:${PORTFOLIO_DATA.phone.replace(/[^+\d]/g, "")}`,
-      icon: Phone,
       external: false,
     },
     {

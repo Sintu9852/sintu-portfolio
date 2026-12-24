@@ -76,10 +76,13 @@ export function Navbar() {
             <span>DOWNLOAD RESUME</span>
           </a>
 
-          <span className="hidden md:inline-flex items-center gap-1.5 rounded-full border border-[#DCD6CA] bg-[#FAF8F3] px-3 py-1.5 font-mono-label text-[9.5px] text-[#6E6A63]">
+          <a
+            href="#contact"
+            className="hidden md:inline-flex items-center gap-1.5 rounded-full border border-[#DCD6CA] bg-[#FAF8F3] px-3 py-1.5 font-mono-label text-[9.5px] text-[#6E6A63] hover:border-[#8B121C] hover:text-[#8B121C] transition-colors"
+          >
             <span className="h-1.5 w-1.5 rounded-full bg-[#8B121C]" />
             OPEN TO ROLES
-          </span>
+          </a>
 
           <button
             type="button"
@@ -126,10 +129,14 @@ export function Navbar() {
               <Download className="h-3.5 w-3.5" />
               <span>DOWNLOAD RESUME</span>
             </a>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#DCD6CA] bg-[#F3EFE6] px-3 py-1.5 font-mono-label text-[9.5px] text-[#6E6A63]">
+            <a
+              href="#contact"
+              onClick={() => setMobileOpen(false)}
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#DCD6CA] bg-[#F3EFE6] px-3 py-1.5 font-mono-label text-[9.5px] text-[#6E6A63] hover:border-[#8B121C] hover:text-[#8B121C] transition-colors"
+            >
               <span className="h-1.5 w-1.5 rounded-full bg-[#8B121C]" />
               OPEN TO ROLES
-            </span>
+            </a>
           </div>
         </nav>
       )}

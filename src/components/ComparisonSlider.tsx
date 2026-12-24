@@ -79,11 +79,11 @@ export function ComparisonSlider() {
               <div className="flex items-center gap-2.5">
                 <span className="h-3 w-3 rounded-full bg-[#8B121C]" />
                 <span className="font-mono-label text-[11px] font-semibold text-[#1A1918]">
-                  BAHIBOND · LIVE PRODUCTION CONSOLE
+                  BAHIBOND · PRODUCT INTERFACE PREVIEW
                 </span>
               </div>
               <span className="rounded-full bg-[#8B121C] px-2.5 py-0.5 font-mono-label text-[9px] text-[#FAF8F3]">
-                LIVE UI
+                IN DEVELOPMENT
               </span>
             </div>
 
@@ -125,7 +125,7 @@ export function ComparisonSlider() {
 
             <div className="flex items-center justify-between border-t border-[#DCD6CA] pt-3 font-mono-label text-[10px] text-[#6E6A63]">
               <span>STACK: REACT NATIVE · EXPRESS.JS · POSTGRESQL</span>
-              <span className="text-[#8B121C]">READY</span>
+              <span className="text-[#8B121C]">IN DEVELOPMENT</span>
             </div>
           </div>
 

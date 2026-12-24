@@ -71,7 +71,6 @@ export const PORTFOLIO_DATA = {
     "B.Tech CSE undergraduate building web and Android applications across frontend, backend, databases, APIs, networking, and security.",
   location: "Kishanganj, Bihar, India",
   email: "sintukumar35119@gmail.com",
-  phone: "+91-9852822898",
   linkedinUrl: "https://www.linkedin.com/in/sintukumar27/",
   linkedinLabel: "linkedin.com/in/sintukumar27",
   githubUrl: "https://github.com/Sintu9852",
@@ -425,7 +424,7 @@ export const PORTFOLIO_DATA = {
       organization: "Government Engineering College, Kishanganj",
       location: "Kishanganj, Bihar (Expected Graduation: 2027)",
       details: [
-        "Pursuing Bachelor of Technology in Computer Science and Engineering (Reg. No. 23105142038).",
+        "Pursuing Bachelor of Technology in Computer Science and Engineering.",
         "Relevant coursework: Data Structures & Algorithms, Computer Networks, DBMS, Operating Systems, and Object-Oriented Programming.",
       ],
       tags: ["DSA", "Computer Networks", "DBMS", "Operating Systems", "OOP"],
