@@ -28,7 +28,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[#F3EFE6] text-[#1A1918]">
       <Navbar />
-      <main>
+      <main className="pt-[66px]">
         <HeroSection
           isPortraitPainted={isPortraitPainted}
           onHeroDone={() => setIsPortraitPainted(true)}

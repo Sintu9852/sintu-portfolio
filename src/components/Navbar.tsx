@@ -42,7 +42,7 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-[#DCD6CA] bg-[#F3EFE6]/94 backdrop-blur-sm">
+    <header className="fixed top-0 left-0 right-0 z-30 border-b border-[#DCD6CA] bg-[#F3EFE6]/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-[1260px] items-center justify-between gap-4 px-5 sm:px-8 py-3">
         {/* Left: The Signature Fold Logo + SINTU. */}
         <BrandLogo variant="light" />
