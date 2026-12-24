@@ -71,10 +71,10 @@ export function BrushPaintedText({
 
   useEffect(() => {
     if (prefersReduced) {
-      setRevealedCount(text.length);
-      setFinished(true);
-      onComplete?.();
-      return;
+      const doneTimer = window.setTimeout(() => {
+        onComplete?.();
+      }, 0);
+      return () => window.clearTimeout(doneTimer);
     }
     if (!started) return;
 
@@ -107,7 +107,9 @@ export function BrushPaintedText({
     };
   }, [started, text, delay, duration, prefersReduced, onComplete]);
 
-  const progressRatio = text.length > 0 ? revealedCount / text.length : 1;
+  const effectiveRevealed = prefersReduced ? text.length : revealedCount;
+  const effectiveFinished = prefersReduced ? true : finished;
+  const progressRatio = text.length > 0 ? effectiveRevealed / text.length : 1;
 
   return (
     <Tag className={`relative inline-block ${className}`}>
@@ -131,7 +133,7 @@ export function BrushPaintedText({
               >
                 {wordChars.map((char) => {
                   const idx = globalIdx++;
-                  const isVisible = idx < revealedCount;
+                  const isVisible = idx < effectiveRevealed;
                   return (
                     <span
                       key={`${char}-${idx}`}
@@ -163,7 +165,7 @@ export function BrushPaintedText({
         })()}
 
         {/* Animated micro-paintbrushes at the leading painting edge */}
-        {!finished && started && !prefersReduced && (
+        {!effectiveFinished && started && !prefersReduced && (
           <motion.span
             aria-hidden="true"
             className="pointer-events-none absolute top-1/2 -translate-y-1/2 z-20 flex items-center gap-0.5"
