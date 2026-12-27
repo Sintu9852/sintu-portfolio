@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { ArrowRight, ArrowUp, Download, Mail, Send } from "lucide-react";
+import { ArrowRight, ArrowUp, ExternalLink, Mail, Send } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { BrushPaintedText } from "./BrushText";
 import { BrandLogo } from "./BrandLogo";
@@ -150,11 +150,12 @@ export function ContactFooter() {
               <div>
                 <a
                   href={PORTFOLIO_DATA.resumeUrl}
-                  download={PORTFOLIO_DATA.resumeFilename}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-[#1A1918] bg-[#FAF8F3] px-4 py-2 font-mono-label text-[10.5px] font-medium text-[#1A1918] hover:bg-[#8B121C] hover:border-[#8B121C] hover:text-[#FAF8F3] transition-colors"
                 >
-                  <Download className="h-3.5 w-3.5" />
-                  <span>DOWNLOAD RESUME (PDF)</span>
+                  <span>VIEW RESUME (PDF)</span>
+                  <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </div>
             </div>

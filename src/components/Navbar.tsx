@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Download, Menu, X } from "lucide-react";
+import { ExternalLink, Menu, X } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { BrandLogo } from "./BrandLogo";
 
@@ -69,11 +69,12 @@ export function Navbar() {
         <div className="flex items-center gap-2.5 shrink-0">
           <a
             href={PORTFOLIO_DATA.resumeUrl}
-            download={PORTFOLIO_DATA.resumeFilename}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-[#8B121C] px-3.5 py-1.5 font-mono-label text-[10px] font-medium text-[#FAF8F3] hover:bg-[#6E0D16] transition-colors"
           >
-            <Download className="h-3 w-3" />
-            <span>DOWNLOAD RESUME</span>
+            <span>VIEW RESUME</span>
+            <ExternalLink className="h-3 w-3" />
           </a>
 
           <a
@@ -122,12 +123,13 @@ export function Navbar() {
           <div className="pt-2 flex flex-wrap items-center justify-between gap-2">
             <a
               href={PORTFOLIO_DATA.resumeUrl}
-              download={PORTFOLIO_DATA.resumeFilename}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}
               className="inline-flex items-center gap-1.5 rounded-full bg-[#8B121C] px-4 py-2 font-mono-label text-[10.5px] text-[#FAF8F3]"
             >
-              <Download className="h-3.5 w-3.5" />
-              <span>DOWNLOAD RESUME</span>
+              <span>VIEW RESUME</span>
+              <ExternalLink className="h-3.5 w-3.5" />
             </a>
             <a
               href="#contact"
